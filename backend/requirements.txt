@@ -1,0 +1,11 @@
+Flask
+flask-cors
+flask-sqlalchemy
+python-dotenv
+PyMuPDF
+pdfplumber
+python-docx
+python-magic-bin
+werkzeug
+hypothesis
+pytest
